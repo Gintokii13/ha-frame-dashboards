@@ -702,6 +702,14 @@ button_card_templates:
       .hero-count { font-size: 72px; }
       .hero-count small { font-size: 14px; }
       .hero--empty .hero-title { font-size: 30px; }
+      @media (max-width: 767px) {
+      .hero { flex-direction: column; flex-wrap: nowrap; gap: 8px; padding: 16px 18px; height: auto; min-height: 100%; }
+      .hero-title { font-size: 34px; line-height: 1.05; }
+      .hero-count { flex-direction: row; align-items: baseline; justify-content: flex-start; gap: 10px; font-size: 60px; line-height: .9; }
+      .hero-count small { margin-top: 0; }
+      .hero--foot > .hero-foot { flex-basis: auto; max-height: none; }
+      .hero-foot { flex-wrap: wrap; row-gap: 6px; }
+      }
   frame_openings:
     custom_fields:
       body: |
